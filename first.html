@@ -1,15 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sign Up</title>
+  <title>Login Page</title>
+  <link rel="icon" type="image/png" href="c:\Users\USER\Downloads\Wallpapers\این نیز بگذرد.png">
+  <link rel="stylesheet" href="tr.css">
 </head>
-<body style="background-color: #f0f0f0; font-family: Arial, sans-serif; text-align: center; padding-top: 50px;">
-  <h1>Welcome!</h1>
-  <form method="POST">
-    <input type="text" name="username" placeholder="Enter your name:">
-    <input type="submit" value="submit">
-  </form>
+
+<body>
+
+  <div class="login-container">
+    <form class="login-form">
+      <h1>Welcome!</h1>
+      <p>Login to your account</p>
+
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password" required>
+      </div>
+
+      <div class="options">
+        <label>
+          <input type="checkbox">
+          Remember me
+        </label>
+
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <button type="submit">Login</button>
+
+      <p class="signup">
+        Don't have an account?
+        <a href="#">Sign up</a>
+      </p>
+    </form>
+  </div>
+
 </body>
+
 </html>
